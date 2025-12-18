@@ -1,0 +1,8 @@
+strands-agents>=1.0.0
+strands-agents-tools>=0.2.0
+ddgs
+strands-agents[ollama]
+PyPDF2>=3.0.0
+requests
+strands-agents[litellm]
+aiohttp>=3.12.13
